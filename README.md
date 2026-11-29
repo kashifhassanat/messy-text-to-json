@@ -10,7 +10,7 @@ Install uv. Open PowerShell in the project folder and run this command once.
 Copy-Item .env.example .env
 ```
 
-Open `.env` and enter your Groq API key `GROQ_API_KEY=`. Then run the extractor.
+Open `.env` and enter your Gemini API key `GEMINI_API_KEY=`. Then run the extractor.
 
 ```powershell
 uv run extract.py "I want QA tester in Sargodha. Office only. PKR 50k per month."
